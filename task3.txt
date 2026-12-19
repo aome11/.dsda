@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <conio.h>
+#include <math.h>
+
+#define MAX 3
+
+int main() {
+	char* arr[MAX];
+	char buff[100];
+	int B;
+	scanf_s("%d", &B); getchar();
+
+
+
+	
+	for (int i = 0; i < MAX; i++) {
+		gets_s(buff);
+		arr[i] = _strdup(buff);
+	}
+
+	for (int i = 0; i < MAX; i++) {
+
+
+		int number10 = 0;
+		int discharge = 0;
+		for (int j = strlen(arr[i]) - 1; j >= 0; j--) {
+			number10 += ( ((int)(arr[i][j]) - 48)) * pow(B, discharge);
+			discharge++;
+		}
+		printf("%d ", number10);
+
+	}
+
+}

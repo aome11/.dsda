@@ -1,0 +1,30 @@
+//#include <stdio.h>
+//#include <stdlib.h>
+//#include <string.h>
+//#include <conio.h>
+//#include <time.h>
+//#include <math.h>
+//
+//#define MaxArraySize 100
+//#define MaxStringSize 100
+//
+//
+//int main() {
+//
+//	unsigned int number7, number10 = 0;
+//	int discharge = 0;
+//
+//
+//
+//	scanf_s("%u", &number7);
+//
+//	while (number7 > 0) {
+//		number10 += (number7 % 10) * pow(7,discharge);
+//		number7 /= 10;
+//		discharge += 1;
+//	}
+//
+//
+//	printf("%d", number10);
+//	return 0;
+//}

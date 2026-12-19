@@ -1,0 +1,45 @@
+#include <stdio.h>
+#define maxI 3
+#define maxJ 4
+
+int main() {
+    double arr[10][10];
+    int index = 0;
+    double minSum = 0;
+    int buffIndex;
+
+    for (int i = 0; i < maxI; i++) {
+        for (int j = 0; j < maxJ; j++) {
+            scanf_s("%lf", &arr[i][j]);
+        }
+    }
+
+
+    for (int i = 0; i < maxJ; i++) {
+        double sum = 0;
+        
+        for (int j = 0; j < maxI; j++) {
+            sum += arr[j][i];
+            buffIndex = i;
+        }
+
+        if (sum < minSum || buffIndex == 0) {
+            minSum = sum;
+            printf("%lf  %d\n\n", sum, buffIndex);
+            index = buffIndex;
+        }
+
+    }
+
+
+    for (int i = 0; i < maxI; i++) {
+        for (int j = 0; j < maxJ; j++) {
+            printf("%.4lf  ", arr[i][j]);
+        }
+        printf("\n");
+    }
+
+
+    printf("%d", index + 1 );
+
+}

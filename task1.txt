@@ -1,0 +1,28 @@
+//#include <stdio.h>
+//#include <math.h>
+//
+//
+//double function(double x) {
+//	double z;
+//	z = sin(x + 3.14 / 3) - pow(x*x - 0.3 * x, 1.0/3.0);
+//	return z;
+//
+//}
+//
+//
+//int main() {
+//	int x0, xk;
+//	scanf_s("%d", &x0);
+//	scanf_s("%d", &xk);
+//
+//	double p = (xk - x0) / 100.0, sum = 0.0;
+//
+//
+//	for (double i = x0; i < xk; i += p) {
+//		sum += function(i);
+//	}
+//
+//	printf("%lf", (sum/100.0));
+//
+//	return 0;
+//}

@@ -1,0 +1,48 @@
+//#include <stdio.h>
+//#include <stdlib.h>
+//#include <string.h>
+//#include <conio.h>
+//#include <time.h>
+//#include <math.h>
+//
+//
+//#define MAX 100
+//
+//int main() {
+//	char sentence[MAX], newSentecne[MAX], *p = sentence, *i = newSentecne;
+//	int space = 0, numberWord;
+//	printf("Sentence: ");
+//	gets_s(sentence);
+//	printf("Number word: ");
+//	scanf_s("%d", &numberWord);
+//	while (*p != '\0') {
+//		if (space + 1 == numberWord) {
+//
+//			for (int j = 0; j < 3; j++) {
+//				*i = '?';
+//				i++;
+//			}
+//
+//			while (*p != ' ' && *p != '\0') {
+//				p++;
+//			}
+//			*i = *p;
+//		}
+//
+//
+//		if (*p == ' ') {
+//			space++;
+//		
+//		}
+//		*i = *p;
+//		i++;
+//		p++;
+//		
+//	}
+//	
+//	*(i) = '\0';
+//	printf("%s", newSentecne);
+//
+//
+//	return 0;
+//}

@@ -1,0 +1,29 @@
+//#define _CRT_SECURE_NO_WARNINGS 
+//#include <stdio.h>
+//#include <string.h>
+//#include <stdlib.h>
+//
+//#define MAX_CALLS 50
+//
+//
+//
+//int main() {
+//    system("chcp 1251");
+//    char letter[] = "ﬂ Àﬁ¡Àﬁ À‹¬≤¬—‹ ” œŒÀ≤“≈’Õ≤ ”! ";
+//    char *p = letter;
+//    if (*(p + strlen(p) -  1) == ' ') {
+//        *(p + strlen(p) - 1) = '\0';
+//    }
+//
+//    p = NULL;
+//
+//    p = strrchr(letter, ' ');
+//    p--;
+//    while (*p != ' ')
+//    {
+//        *p = '#';
+//        p--;
+//    }
+//    puts(letter);
+//    return 0;
+//}
